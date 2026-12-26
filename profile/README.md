@@ -1,5 +1,6 @@
 <div align="center">
-  <img src="./bitmunk-logo.svg" alt="Bitmunk" width="112" height="112" />
+  <img src="./mascot-human.webp" alt="Bitmunk — Humans mode mascot" width="132" height="132" />
+  <img src="./mascot-agent.webp" alt="Bitmunk — Agents mode Verifier mascot" width="132" height="132" />
   <h1>Bitmunk</h1>
   <p><strong>An LLM-first programming language built so AI agents ship verified, secure software on the first pass.</strong></p>
   <p>
