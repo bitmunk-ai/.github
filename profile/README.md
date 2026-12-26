@@ -1,7 +1,8 @@
 <div align="center">
   <img src="./bitmunk-hero.jpg" alt="Bitmunk — Human creative intent meets AI formal verification" width="760" />
   <h1>Bitmunk</h1>
-  <p><strong>An LLM-first programming language built so AI agents ship verified, secure software on the first pass.</strong></p>
+  <p><strong>The programming language built for vibe coding.</strong></p>
+  <p>An LLM-first programming language built so AI agents ship verified, secure software on the first pass.</p>
   <p>
     <a href="https://bitmunk.ai">Website</a> &middot;
     <a href="https://acorns.bitmunk.ai">Acorn Registry</a> &middot;
