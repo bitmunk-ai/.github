@@ -4,7 +4,7 @@
   <p><strong>An LLM-first programming language built so AI agents ship verified, secure software on the first pass.</strong></p>
   <p>
     <a href="https://bitmunk.ai">Website</a> &middot;
-    <a href="https://acorn.bitmunk.ai">Acorn Registry</a> &middot;
+    <a href="https://acorns.bitmunk.ai">Acorn Registry</a> &middot;
     <a href="https://github.com/bitmunk-ai/bitmunk/blob/main/docs/language-reference.md">Language Docs</a> &middot;
     <a href="https://github.com/bitmunk-ai/bitmunk/blob/main/docs/THREAT_MODEL.md">Threat Model</a> &middot;
     <a href="https://github.com/bitmunk-ai/bitmunk/releases">Releases</a>
