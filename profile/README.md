@@ -23,7 +23,7 @@ Bitmunk strips away human-centric syntax ambiguity and moves correctness, securi
 - **Mandatory inline TDD & `@verified` proofs** checked by the compiler before a binary is emitted
 - **Colorless M:N structured concurrency** (`par`, `par_map`, `race`) with mandatory timeouts
 - **First-party AI operators** (`decide<T>`, `answer<T>`) and `FROM scratch` OCI containers via `bmdock`
-- **Acorn package manager** with capability-audited packages
+- **Acorn package manager** with SHA-256 Merkle-verified GitHub/Git package hydration and capability ceilings
 
 ### Quick Install
 
@@ -33,4 +33,8 @@ curl -fsSL https://github.com/bitmunk-ai/bitmunk/releases/latest/download/instal
 
 ### Repositories
 
-- **[bitmunk-ai/bitmunk](https://github.com/bitmunk-ai/bitmunk)** — Core language, self-hosted compiler, standard library, Acorn CLI, `bmdock`, websites, and examples *(being modularized into dedicated repositories for the language, packages, websites, and examples)*
+- **[bitmunk-ai/bitmunk](https://github.com/bitmunk-ai/bitmunk)** — Core language, offline self-hosted compiler (`bitmunk`), standalone Acorn CLI (`acorn`), pure-Bitmunk `.bmcert` proof checker (`bitmunk-core`), modular static runtimes, `bmdock` `FROM scratch` OCI container builder, and core language examples (`ai_triage_engine`, `verified_triage_core`).
+- **[bitmunk-ai/acorns](https://github.com/bitmunk-ai/acorns)** — Official first-party Acorn packages (`bm_json`, `bm_base64`, `bm_web_kit`, `bm_odm`, `bm_nb3`) and package showcase examples (`web_primitives_poc`, `firestore_odm_service`, `vibe_tracker`, `vibe_crm`, `vibe_saas`, `vibe_game`).
+- **[bitmunk-ai/registry](https://github.com/bitmunk-ai/registry)** — Native Bitmunk service powering the [Acorn Package Registry (`acorns.bitmunk.ai`)](https://acorns.bitmunk.ai), indexing GitHub/Git tags and SHA-256 Merkle digests.
+- **[bitmunk-ai/website](https://github.com/bitmunk-ai/website)** — Native Bitmunk HTTP server and interactive compiler workbench powering [bitmunk.ai](https://bitmunk.ai).
+- **[bitmunk-ai/acornpay](https://github.com/bitmunk-ai/acornpay)** — Formally `@verified` AI Mini-Bank showcase built in Bitmunk with `bm_odm` and `bm_web_kit`.
